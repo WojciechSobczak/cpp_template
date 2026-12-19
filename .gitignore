@@ -1,0 +1,8 @@
+.conan
+.workspace
+.mypy_cache
+.idea
+.vs
+.vscode
+__pycache__
+build
